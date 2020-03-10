@@ -1,5 +1,7 @@
 Welcome to the kubernetes.cluster wiki!
 
+https://gitlab.com/jgarr/k8os
+
 Pin the master and worker nodes to the Router
 
 Plugin USB stick
@@ -23,5 +25,13 @@ openssl x509 -pubkey -in /etc/kubernetes/pki/ca.crt | openssl rsa -pubin -outfor
 Example:
 fa750190feeb9c69d00474fafd77cce88505b6a41bb541659464ad4beaa8f0d7
 
+sha256:fa750190feeb9c69d00474fafd77cce88505b6a41bb541659464ad4beaa8f0d7
 
 worker nodes:
+kubeadm join –discovery-file /etc/kubernetes/kubelet.conf
+
+kubeadm join –discovery-file https:k8s-master//url/file.conf
+
+/etc/kubernetes/kubelet.conf
+
+
