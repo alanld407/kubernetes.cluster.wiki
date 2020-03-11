@@ -3,6 +3,7 @@ Welcome to the kubernetes.cluster wiki!
 https://gitlab.com/jgarr/k8os
 
 yum install git
+cd /tmp
 git clone https://gitlab.com/jgarr/k8os.git
 
 
