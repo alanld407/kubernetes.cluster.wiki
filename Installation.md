@@ -2,6 +2,10 @@ Welcome to the kubernetes.cluster wiki!
 
 https://gitlab.com/jgarr/k8os
 
+yum install git
+git clone https://gitlab.com/jgarr/k8os.git
+
+
 Pin the master and worker nodes to the Router
 
 Plugin USB stick
