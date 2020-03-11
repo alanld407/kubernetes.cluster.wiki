@@ -24,6 +24,25 @@ master node
 https://kubernetes.io/docs/reference/setup-tools/kubeadm/kubeadm-init/
 kubeadm init
 
+mkdir -p /etc/cni/net.d/
+vi /etc/cni/net.d/10-weave.conflist
+{
+"cniVersion": "0.3.0",
+"name": "weave",
+"plugins": [
+{
+"name": "weave",
+"type": "weave-net",
+"hairpinMode": true
+},
+{
+"type": "portmap",
+"capabilities": {"portMappings": true},
+"snat": true
+}
+]
+}
+
 Create Key
 openssl x509 -pubkey -in /etc/kubernetes/pki/ca.crt | openssl rsa -pubin -outform der 2>/dev/null | openssl dgst -sha256 -hex | sed 's/^.* //'
 
