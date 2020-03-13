@@ -70,4 +70,8 @@ https://kubernetes.io/docs/concepts/cluster-administration/addons/
 Join worker nodes:
 kubeadm join 10.176.80.123:6443 --token yuyogm.ymjb7abmhtnvbaus --discovery-token-ca-cert-hash sha256:b07dc16925dcb94a98ac03e49f10bdd175847c7947550108ba723f5573f885cb
 
+mkdir -p $HOME/.kube
+sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
+sudo chown $(id -u):$(id -g) $HOME/.kube/config
+
 
