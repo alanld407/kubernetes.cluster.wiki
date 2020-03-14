@@ -74,4 +74,9 @@ mkdir -p $HOME/.kube
 sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
 sudo chown $(id -u):$(id -g) $HOME/.kube/config
 
+## Need to disable 
+KUBEADM_INIT_OPTIONS ?= ' --feature-gates CoreDNS=true'
+
+Need to change
+curl --insecure  https://kubernetes:6443/kubeadm.token
 
