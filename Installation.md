@@ -81,3 +81,7 @@ Need to change
 curl --insecure  https://kubernetes:6443/kubeadm.token
 /opt/k8s/scripts/kubeadm-join.sh
 /etc/systemd/system/multi-user.target.wants/kubeadm-join.service
+
+openssl s_client -showcerts -servername kubernetes -connect kubernetes:6443
+
+
