@@ -4,7 +4,7 @@ brew upgrade helm
 helm repo add stable https://kubernetes-charts.storage.googleapis.com
 helm search repo stable
 
-
+> 
 helm install stable/airflow --version 6.5.0
 Error: must either provide a name or specify --generate-name
 [Alans-MacBook-Pro:~] aland% helm install stable/airflow --version 6.5.0 --generate-name
@@ -21,3 +21,4 @@ Congratulations. You have just deployed Apache Airflow
    kubectl port-forward --namespace default $POD_NAME 8080:8080
 
 2. Open Airflow in your web browser
+> 
