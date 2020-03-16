@@ -1,5 +1,5 @@
 https://www.techotopia.com/index.php/Adding_a_New_Disk_Drive_to_a_CentOS_System
-
+https://www.howtoforge.com/tutorial/mount-ntfs-centos/
 ```
 ls /dev/sd*
 
