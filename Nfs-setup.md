@@ -6,8 +6,7 @@ This was needed to get the clients working
 /var/nfs        10.176.80.123/24(rw,sync,no_subtree_check)
 
 client:
-
-mount 10.176.80.123:/home /mnt/nfs/home *
+mount 10.176.80.123:/home /mnt/nfs/home
 mount 10.176.80.123:/var/nfs /mnt/nfs/var/nfs
 
 vi /etc/fstab
