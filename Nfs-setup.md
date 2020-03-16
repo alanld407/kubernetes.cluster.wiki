@@ -7,8 +7,7 @@ This was needed to get the clients working
 
 client:
 
-mount 10.176.80.123:/home /mnt/nfs/home
-
+mount 10.176.80.123:/home /mnt/nfs/home *
 mount 10.176.80.123:/var/nfs /mnt/nfs/var/nfs
 
 vi /etc/fstab
