@@ -1,5 +1,6 @@
 Welcome to the kubernetes.cluster wiki!
 
+```
 https://gitlab.com/jgarr/k8os
 
 yum install git
@@ -83,5 +84,5 @@ curl --insecure  https://kubernetes:6443/kubeadm.token
 /etc/systemd/system/multi-user.target.wants/kubeadm-join.service
 
 openssl s_client -showcerts -servername kubernetes -connect kubernetes:6443 > cacert.pem
-
+```
 
