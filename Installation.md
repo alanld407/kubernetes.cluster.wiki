@@ -10,6 +10,55 @@ git clone https://gitlab.com/jgarr/k8os.git
 
 Pin the master and worker nodes to the Router
 
+Kubernetes Node:
+vi /etc/kubernetes/kubeadm.env 
+#KUBEADM_INIT_OPTIONS= --feature-gates CoreDNS=true
+KUBEADM_INIT_OPTIONS= 
+
+cd /etc/systemd/system/multi-user.target.wants/
+mkdir DELETE
+mv kubeadm-join.service DELETE/
+
+Run
+/etc/kubernetes/kubeadm.env
+/opt/k8s/scripts/kubeadm-init.sh
+/opt/k8s/scripts/cni-init.sh
+/opt/k8s/scripts/kubeadm-token-web.sh
+
+
+Your Kubernetes control-plane has initialized successfully!
+
+To start using your cluster, you need to run the following as a regular user:
+
+  mkdir -p $HOME/.kube
+  sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
+  sudo chown $(id -u):$(id -g) $HOME/.kube/config
+
+You should now deploy a pod network to the cluster.
+Run "kubectl apply -f [podnetwork].yaml" with one of the options listed at:
+  https://kubernetes.io/docs/concepts/cluster-administration/addons/
+
+Then you can join any number of worker nodes by running the following on each as root:
+
+kubeadm join 10.176.80.101:6443 --token l9o76a.p3ga92jsxtelnrcp \
+    --discovery-token-ca-cert-hash sha256:6927274571653861602d366edb6fa5a0a94ed6a80d2f61d24e314b4f18ea25af \
+node/kubernetes untainted
+
+
+reboot
+
+## Check Services
+systemctl status kubeadm-init 
+or
+journalctl -flu kubeadm-init
+
+
+reboot
+
+##On all other machines
+ssh-keygen -R 192.168.1.123  ## kubernetes machine
+
+
 Plugin USB stick
 boot computer wait for installation
 yum update
