@@ -1,3 +1,4 @@
+```
 brew install helm
 brew upgrade helm
 
@@ -13,3 +14,7 @@ Congratulations. You have just deployed Apache Airflow
      kubectl port-forward --namespace default $POD_NAME 8080:8080
 
   2. Open Airflow in your web browser
+
+to uninstall
+helm uninstall "airflow-1584299881"
+```
