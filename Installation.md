@@ -40,6 +40,8 @@ Run "kubectl apply -f [podnetwork].yaml" with one of the options listed at:
 
 Then you can join any number of worker nodes by running the following on each as root:
 
+curl  -k https://kubernetes:8443/kubeadm.token
+
 kubeadm join 10.176.80.101:6443 --token l9o76a.p3ga92jsxtelnrcp \
     --discovery-token-ca-cert-hash sha256:6927274571653861602d366edb6fa5a0a94ed6a80d2f61d24e314b4f18ea25af \
 node/kubernetes untainted
@@ -58,6 +60,10 @@ reboot
 ##On all other machines
 ssh-keygen -R 192.168.1.123  ## kubernetes machine
 
+## On Mac edit
+vi ~/.kube/config
+or
+scp root@kubernetes:/etc/kubernetes/admin.conf ~/.kube/config
 
 Plugin USB stick
 boot computer wait for installation
