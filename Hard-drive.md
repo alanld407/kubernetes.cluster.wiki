@@ -6,3 +6,12 @@ mount /dev/sdb1 /disk1
 
 vi /etc/fstab
 LABEL=/disk1         /disk1               ext3    defaults        1 2
+
+
+$ vi /etc/fstab
+/dev/sdb2 /newdrive ext4 defaults 0 0
+
+#/dev/sdb1 on /disk1 type xfs (rw,relatime,attr2,inode64,noquota)
+
+vi /etc/fstab
+192.168.1.100:/nfs_share /newdrive nfs defaults 0 0
