@@ -54,6 +54,10 @@ check to see of the bootstrap process is running
 docker ps
 check to see if the bootstrap pod is running
 
+if not run the following by hand
+/opt/k8s/scripts/kubeadm-token-web.sh
+
+
 reboot
 
 ## Check Services
