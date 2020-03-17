@@ -50,6 +50,9 @@ node/kubernetes untainted
 
 kubeadm join --discovery-token-unsafe-skip-ca-verification --token $(curl --silent -k https://kubernetes:8443/kubeadm.token) kubernetes:6443 --ignore-preflight-errors=all
 
+check to see of the bootstrap process is running
+docker ps
+check to see if the bootstrap pod is running
 
 reboot
 
