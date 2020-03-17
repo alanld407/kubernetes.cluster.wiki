@@ -49,6 +49,7 @@ node/kubernetes untainted
 
 rm -r /etc/kubernetes
 mkdir /etc/kubernetes
+mkdir /etc/kubernetes/manifests
 
 ## kubeadm join will rebuild the contents in etc/kubernetes
 kubeadm join --discovery-token-unsafe-skip-ca-verification --token $(curl --silent -k https://kubernetes:8443/kubeadm.token) kubernetes:6443 --ignore-preflight-errors=all
