@@ -74,6 +74,7 @@ ssh-keygen -R 10.176.80.101  ## kubernetes machine
 ## On Mac edit
 vi ~/.kube/config
 or
+mkdir ~/.kube
 scp root@kubernetes:/etc/kubernetes/admin.conf ~/.kube/config
 
 Plugin USB stick
