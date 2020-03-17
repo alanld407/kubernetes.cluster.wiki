@@ -47,6 +47,10 @@ kubeadm join 10.176.80.101:6443 --token l9o76a.p3ga92jsxtelnrcp \
 node/kubernetes untainted
 
 
+
+kubeadm join --discovery-token-unsafe-skip-ca-verification --token $(curl --silent -k https://kubernetes:8443/kubeadm.token) kubernetes:6443 --ignore-preflight-errors=all
+
+
 reboot
 
 ## Check Services
