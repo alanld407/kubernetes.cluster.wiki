@@ -69,7 +69,7 @@ journalctl -flu kubeadm-init
 reboot
 
 ##On all other machines
-ssh-keygen -R 192.168.1.123  ## kubernetes machine
+ssh-keygen -R 10.176.80.101  ## kubernetes machine
 
 ## On Mac edit
 vi ~/.kube/config
