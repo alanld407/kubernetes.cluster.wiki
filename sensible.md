@@ -7,4 +7,13 @@ sudo ssh-copy-id -i ~/.ssh/kubernetes root@kubernetes
 
 
 ansible kubernetes -m ping -vvv -u root --private-key=~/.ssh/kubernetes
+ansible kubernetes -a "ping -c 1 localhost" -vvv -u root --private-key=~/.ssh/kubernetes
+
+
+ansible kubernetes -a "uname -a" -vvv -u root --private-key=~/.ssh/kubernetes
+
+
+ansible-playbook kubernetes nfs.yaml -vvv -u root --private-key=~/.ssh/kubernetes.pub
+
+
 ```
