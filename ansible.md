@@ -1,8 +1,8 @@
 ```
-ssh-keygen -t rsa -C "root@kubernetes"
+ssh-keygen -t rsa -C "root@kubernetes" -f ~/.ssh/kubernetes
 ssh-copy-id -i ~/.ssh/kubernetes root@kubernetes
 
-sudo ssh-keygen -t rsa -C "root@kubernetes"
+sudo ssh-keygen -t rsa -C "root@kubernetes" -f ~/.ssh/kubernetes
 sudo ssh-copy-id -i ~/.ssh/kubernetes root@kubernetes
 
 
