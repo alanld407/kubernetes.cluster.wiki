@@ -47,7 +47,7 @@ kubeadm join 10.176.80.101:6443 --token l9o76a.p3ga92jsxtelnrcp \
 node/kubernetes untainted
 
 
-rm -r /etc/kubernetes
+rm -rf /etc/kubernetes
 mkdir /etc/kubernetes
 mkdir /etc/kubernetes/manifests
 
