@@ -33,6 +33,7 @@ To start using your cluster, you need to run the following as a regular user:
   mkdir -p $HOME/.kube
   scp root@kubernetes:/etc/kubernetes/admin.conf $HOME/.kube/config
   sudo chown $(id -u):$(id -g) $HOME/.kube/config
+  sudo scp root@kubernetes:/etc/kubernetes/admin.conf /etc/kubernetes/admin.conf
 
 You should now deploy a pod network to the cluster.
 Run "kubectl apply -f [podnetwork].yaml" with one of the options listed at:
