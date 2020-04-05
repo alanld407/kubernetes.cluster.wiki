@@ -9,7 +9,7 @@ sudo ssh-copy-id -i ~/.ssh/kubernetes root@kubernetes
 clients:
 sudo ssh-copy-id -i ~/.ssh/kubernetes root@worker-37ca16
 sudo ssh-copy-id -i ~/.ssh/kubernetes root@worker-e21b7d
-
+sudo ssh-copy-id -i ~/.ssh/kubernetes root@worker-e09a81
 
 ansible:
 
